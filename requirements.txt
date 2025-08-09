@@ -1,0 +1,8 @@
+google-adk
+brave-search
+requests
+beautifulsoup4
+PyPDF2
+pymupdf
+google-cloud-secret-manager
+google-auth
